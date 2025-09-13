@@ -1,0 +1,63 @@
+.navbar {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 1200px;
+  padding: 8px 24px; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  z-index: 1000;
+  font-family: 'Inter', sans-serif;
+  box-shadow: inset;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+  color: #2D2D2D;
+}
+
+.navLinks {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.navLinks a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #2D2D2D;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navLinks a:hover {
+  color: #ffffff;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.loginBtn {
+  padding: 10px 24px;
+  background: linear-gradient(90deg, #7B56FC, #8D4FFF);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(123, 86, 252, 0.4);
+  transition: background 0.3s ease;
+}
+
+.loginBtn:hover {
+  background: linear-gradient(90deg, #6b49e1, #7a40d4);
+}
